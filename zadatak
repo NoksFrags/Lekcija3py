@@ -1,0 +1,6 @@
+zamislite da kreirate program lojalnosti za popularnu trgovinu i da trebate provjeriti da li je određeni kupac dio
+ovog programa
+
+ako jeste, trebali biste mu odobriti pogodnosti i popuste povezane s programom
+
+npr. loyalty_members = {”Alice”, “Bob”, “Charlie”}
